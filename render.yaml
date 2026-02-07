@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: ema-telegram-bot
+    env: python
+    plan: free
+    startCommand: python app.py
