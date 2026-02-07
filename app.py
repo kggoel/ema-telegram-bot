@@ -59,3 +59,10 @@ def webhook():
         run_scan()
         send("Scan completed.")
     return "ok"
+
+import time
+print("Bot is running...")
+while True:
+    time.sleep(60)
+
+
